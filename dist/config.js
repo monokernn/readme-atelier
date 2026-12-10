@@ -1,6 +1,6 @@
 import { parse, stringify } from 'yaml';
 import { isHex, normHex } from './util.js';
-export const THEME_IDS = ['minimal', 'y2k', 'minecraft', 'terminal', 'pixel', 'garden'];
+export const THEME_IDS = ['minimal', 'y2k', 'minecraft', 'terminal', 'pixel', 'garden', 'sea-railway'];
 export const SECTION_IDS = ['header', 'socials', 'stats', 'activity', 'repos', 'stack', 'footer'];
 export const SOCIAL_KINDS = [
     'x', 'github', 'website', 'linkedin', 'telegram', 'email', 'youtube', 'discord', 'twitch', 'bluesky', 'instagram', 'devto',
@@ -66,7 +66,7 @@ export function configToYaml(cfg) {
             delete clean[k];
     }
     return ('# Readme Atelier: edit this file, commit, and your profile rebuilds itself.\n' +
-        '# Themes: minimal · y2k · minecraft · terminal · pixel · garden\n' +
+        '# Themes: minimal · y2k · minecraft · terminal · pixel · garden · sea-railway\n' +
         '# Docs: https://github.com/monokernn/readme-atelier#config\n\n' +
         stringify(clean, { lineWidth: 0 }));
 }

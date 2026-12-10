@@ -1,4 +1,4 @@
-export type ThemeId = 'terminal' | 'y2k' | 'pixel' | 'minimal' | 'garden' | 'minecraft';
+export type ThemeId = 'terminal' | 'y2k' | 'pixel' | 'minimal' | 'garden' | 'minecraft' | 'sea-railway';
 export type Scheme = 'light' | 'dark';
 
 export interface Language {

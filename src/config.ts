@@ -2,7 +2,7 @@ import { parse, stringify } from 'yaml';
 import type { AtelierConfig, Ctx, Profile, Scheme, SectionId, Social, SocialKind, ThemeId } from './types.js';
 import { isHex, normHex } from './util.js';
 
-export const THEME_IDS: ThemeId[] = ['minimal', 'y2k', 'minecraft', 'terminal', 'pixel', 'garden'];
+export const THEME_IDS: ThemeId[] = ['minimal', 'y2k', 'minecraft', 'terminal', 'pixel', 'garden', 'sea-railway'];
 export const SECTION_IDS: SectionId[] = ['header', 'socials', 'stats', 'activity', 'repos', 'stack', 'footer'];
 export const SOCIAL_KINDS: SocialKind[] = [
   'x', 'github', 'website', 'linkedin', 'telegram', 'email', 'youtube', 'discord', 'twitch', 'bluesky', 'instagram', 'devto',
@@ -63,7 +63,7 @@ export function configToYaml(cfg: AtelierConfig): string {
   }
   return (
     '# Readme Atelier: edit this file, commit, and your profile rebuilds itself.\n' +
-    '# Themes: minimal · y2k · minecraft · terminal · pixel · garden\n' +
+    '# Themes: minimal · y2k · minecraft · terminal · pixel · garden · sea-railway\n' +
     '# Docs: https://github.com/monokernn/readme-atelier#config\n\n' +
     stringify(clean, { lineWidth: 0 })
   );
